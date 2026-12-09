@@ -1,0 +1,5 @@
+method,smooth,composite
+TRAP,41.0,22.5
+Endpoint-1,44.0,22.5
+TRAP-2,91.5,19.5
+Endpoint-2,127.0,19.5

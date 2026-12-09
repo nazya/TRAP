@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "It's a TRAP! Transferable-Reserve Adaptive Proximal Gradient Beyond 1.7/L without Line Search"
+authors:
+  - family-names: Tupitsa
+    given-names: Nazarii
+type: software
+preferred-citation:
+  type: unpublished
+  title: "It's a TRAP! Transferable-Reserve Adaptive Proximal Gradient Beyond 1.7/L without Line Search"
+  authors:
+    - family-names: Tupitsa
+      given-names: Nazarii

@@ -1,0 +1,5 @@
+metric,median_to_stable_target,median_to_termination
+accepted_iterations,26.0,77.5
+gradient_evaluations,26.0,77.5
+directional_hessian_contractions,26.0,77.5
+objective_evaluations,27.0,78.5

@@ -1,0 +1,7 @@
+method,standard_initial_step,initial_step_divided_by_10000
+TRAP,32.0,48.0
+AdaBB,31.0,54.5
+adaPGM,38.0,57.5
+AdProxGD,39.5,62.5
+AdaGD,57.0,88.5
+AFFGD,47.0,59.5

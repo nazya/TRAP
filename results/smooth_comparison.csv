@@ -1,0 +1,7 @@
+method,runs,median_stable_iterations
+TRAP,48,41.0
+AdaBB,48,45.0
+adaPGM,48,45.5
+AdProxGD,48,53.5
+AdaGD,48,76.5
+AFFGD,48,52.0
